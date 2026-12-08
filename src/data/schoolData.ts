@@ -11,16 +11,16 @@ import type {
 } from "@/lib/types";
 
 export const SCHOOL_INFO = {
-  name: "Iroko Hall School",
-  shortName: "Iroko Hall",
-  initials: "IHS",
-  motto: "Rooted in Character, Reaching the World",
+  name: "Kingsbridge Academy",
+  shortName: "Kingsbridge Academy",
+  initials: "KA",
+  motto: "Excellence Through Knowledge",
   latinMotto: "Radix · Sapientia · Excellentia",
   address: "14 Admiralty Way Extension, Lekki Phase 1, Lagos, Nigeria",
   phone: "+234 (0) 809 476 5642",
   admissionsPhone: "+234 (0) 809 476 5648",
-  email: "admissions@irokohallschool.edu.ng",
-  generalEmail: "hello@irokohallschool.edu.ng",
+  email: "admissions@kingsbridgeacademy.edu.ng",
+  generalEmail: "hello@kingsbridgeacademy.edu.ng",
   whatsappNumber: "2348094765642",
   founded: "2012",
   hours: "Monday – Friday, 7:30 AM – 3:30 PM",
@@ -67,7 +67,7 @@ export const WHY_CHOOSE_US = [
     number: "03",
     title: "Culture of Poise & Discipline",
     description:
-      "From crisp uniform standards to articulate public speaking and restorative pastoral care, Iroko Hall cultivates quiet self-assurance and moral clarity.",
+      "From crisp uniform standards to articulate public speaking and restorative pastoral care, Kingsbridge Academy cultivates quiet self-assurance and moral clarity.",
   },
   {
     number: "04",
@@ -93,7 +93,7 @@ export const ACADEMIC_LEVELS: AcademicLevel[] = [
       "Nurturing Pastoral Care & Speech Confidence",
     ],
     image: "/images/nursery-learning.jpg",
-    imageAlt: "Iroko Hall Nursery pupils learning with wooden blocks and picture books",
+    imageAlt: "Kingsbridge Academy Nursery pupils learning with wooden blocks and picture books",
     href: "/nursery",
   },
   {
@@ -111,7 +111,7 @@ export const ACADEMIC_LEVELS: AcademicLevel[] = [
       "Oracy, Etiquette & House Leadership",
     ],
     image: "/images/primary-classroom.jpg",
-    imageAlt: "Iroko Hall Primary students collaborating on a classroom STEM project",
+    imageAlt: "Kingsbridge Academy Primary students collaborating on a classroom STEM project",
     href: "/primary",
   },
   {
@@ -129,7 +129,7 @@ export const ACADEMIC_LEVELS: AcademicLevel[] = [
       "Model UN, Duke of Edinburgh & Prefectship",
     ],
     image: "/images/secondary-science.jpg",
-    imageAlt: "Iroko Hall Secondary students conducting chemistry laboratory experiments",
+    imageAlt: "Kingsbridge Academy Secondary students conducting chemistry laboratory experiments",
     href: "/secondary",
   },
 ];
@@ -172,7 +172,7 @@ export const LEADERSHIP_TEAM: LeadershipMember[] = [
 export const FACILITIES: FacilityItem[] = [
   {
     id: "library",
-    title: "The Iroko Library & Media Commons",
+    title: "The Kingsbridge Library & Media Commons",
     category: "Knowledge Sanctuary",
     tagline: "Over 14,000 curated print volumes, quiet study alcoves, and digital research stations.",
     description:
@@ -183,7 +183,7 @@ export const FACILITIES: FacilityItem[] = [
       "Dedicated research librarian support for coursework",
     ],
     image: "/images/library-study.jpg",
-    imageAlt: "Students reading and researching inside the sunlit Iroko Hall Library",
+    imageAlt: "Students reading and researching inside the sunlit Kingsbridge Academy Library",
     aspect: "tall",
   },
   {
@@ -231,7 +231,7 @@ export const FACILITIES: FacilityItem[] = [
       "Dedicated Nursery outdoor motor-skills play park",
     ],
     image: "/images/hero-campus.jpg",
-    imageAlt: "Iroko Hall students on the landscaped Lekki campus courtyard",
+    imageAlt: "Kingsbridge Academy students on the landscaped Lekki campus courtyard",
     aspect: "circle",
   },
   {
@@ -247,7 +247,7 @@ export const FACILITIES: FacilityItem[] = [
       "Annual Drama Production & Christmas Carols by Candlelight",
     ],
     image: "/images/nursery-learning.jpg",
-    imageAlt: "Early Years creative studio and tactile learning tables at Iroko Hall",
+    imageAlt: "Early Years creative studio and tactile learning tables at Kingsbridge Academy",
     aspect: "oval",
   },
   {
@@ -263,7 +263,7 @@ export const FACILITIES: FacilityItem[] = [
       "Registered nurses on campus throughout school hours",
     ],
     image: "/images/hero-campus.jpg",
-    imageAlt: "Sunlit Iroko Hall School campus grounds and academic pavilion",
+    imageAlt: "Sunlit Kingsbridge Academy campus grounds and academic pavilion",
     aspect: "wide",
   },
 ];
@@ -279,7 +279,7 @@ export const CLUB_ACTIVITIES: ClubActivity[] = [
   },
   {
     id: "robotics",
-    name: "Iroko Robotics & Coding Guild",
+    name: "Kingsbridge Robotics & Coding Guild",
     category: "STEM & Debate",
     schedule: "Tuesdays & Thursdays · 2:45 PM",
     description:
@@ -346,7 +346,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   },
   {
     id: "g4",
-    title: "Quiet Research in the Iroko Library",
+    title: "Quiet Research in the Kingsbridge Library",
     caption: "Afternoon independent reading and seminar preparation.",
     category: "Campus",
     image: "/images/library-study.jpg",
@@ -387,7 +387,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: "g9",
     title: "Senior Seminar & Literature Circle",
-    caption: "Afternoon independent study inside the double-height Iroko Library.",
+    caption: "Afternoon independent study inside the double-height Kingsbridge Library.",
     category: "Student Life",
     image: "/images/library-study.jpg",
     shape: "tall",
@@ -405,7 +405,7 @@ export const GALLERY_ITEMS: GalleryItem[] = [
 export const NEWS_ARTICLES: NewsArticle[] = [
   {
     slug: "igcse-wassce-distinction-2026",
-    title: "Iroko Hall Class of 2026 Celebrates Record 98.6% Distinction & Credit Honours",
+    title: "Kingsbridge Academy Class of 2026 Celebrates Record 98.6% Distinction & Credit Honours",
     category: "Academics",
     date: "November 18, 2026",
     readTime: "4 min read",
@@ -414,9 +414,9 @@ export const NEWS_ARTICLES: NewsArticle[] = [
       "Our graduating cohort achieved landmark results across Cambridge IGCSE and WASSCE subjects, earning scholarships to leading universities across three continents.",
     featured: true,
     image: "/images/secondary-science.jpg",
-    imageAlt: "Senior secondary students in the Iroko Hall science laboratory",
+    imageAlt: "Senior secondary students in the Kingsbridge Academy science laboratory",
     content: [
-      "Iroko Hall School is proud to announce an exceptional set of examination results by the Class of 2026 across both the Cambridge IGCSE and West African Senior School Certificate Examinations (WASSCE).",
+      "Kingsbridge Academy is proud to announce an exceptional set of examination results by the Class of 2026 across both the Cambridge IGCSE and West African Senior School Certificate Examinations (WASSCE).",
       "Across 18 examined subjects, 98.6% of all entries achieved grades A*–B (or A1–B3 equivalent), with 100% of our Mathematics, Further Mathematics, Physics, and English Literature candidates attaining Distinction-level passes.",
       "Principal Dr. Folake Adeyemi commended the students and faculty for their steady discipline: 'What moves us most is not merely the grades on paper, but the intellectual curiosity, calm resilience, and mutual support this cohort showed one another throughout the year.'",
       "Graduates from the cohort have already confirmed offers in Medicine, Aerospace Engineering, Architecture, Economics, and Law at the University of Lagos, Pan-Atlantic University, Imperial College London, University of Toronto, and Columbia University.",
@@ -424,7 +424,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   },
   {
     slug: "new-stem-robotics-wing-opens",
-    title: "Opening of the New Iroko Innovation & Robotics Atelier",
+    title: "Opening of the New Kingsbridge Innovation & Robotics Atelier",
     category: "Campus Life",
     date: "November 4, 2026",
     readTime: "3 min read",
@@ -432,9 +432,9 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       "Designed for hands-on prototyping, coding, and sustainable engineering, our new Innovation Wing welcomes students from Year 3 through SSS 3.",
     image: "/images/primary-classroom.jpg",
-    imageAlt: "Students collaborating inside the new Iroko Hall Robotics and STEM classroom",
+    imageAlt: "Students collaborating inside the new Kingsbridge Academy Robotics and STEM classroom",
     content: [
-      "This term marked the official opening of the Iroko Innovation & Robotics Atelier, a purpose-built studio connecting computer science, mechanical prototyping, and environmental design.",
+      "This term marked the official opening of the Kingsbridge Innovation & Robotics Atelier, a purpose-built studio connecting computer science, mechanical prototyping, and environmental design.",
       "Equipped with thirty-two high-performance workstations, modular electronics benches, and 3D fabrication units, the space supports both timetabled ICT lessons and after-school Robotics Guild projects.",
       "Head of STEM, Mr. Chinedu Okafor, noted that early exposure to physical computing equips students to solve real Nigerian infrastructure and sustainability challenges with confidence.",
     ],
@@ -449,11 +449,11 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       "Prospective families are invited to book private Lekki campus tours and register candidates for Nursery, Primary, and JSS 1 placements.",
     image: "/images/hero-campus.jpg",
-    imageAlt: "Students walking through the sunlit Iroko Hall courtyard",
+    imageAlt: "Students walking through the sunlit Kingsbridge Academy courtyard",
     eventMeta: {
       dateLabel: "Saturday, January 23, 2027",
       time: "9:00 AM – 1:00 PM",
-      venue: "Iroko Hall Main Campus, Lekki Phase 1",
+      venue: "Kingsbridge Academy Main Campus, Lekki Phase 1",
     },
     content: [
       "Applications are now open for entry into Nursery, Primary (Years 1–5), and Junior Secondary (JSS 1) for the upcoming academic session.",
@@ -471,7 +471,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       "Spirited sportsmanship, relay records, and vibrant parent cheer marked a memorable week on the Admiralty Campus Grounds.",
     image: "/images/library-study.jpg",
-    imageAlt: "Iroko Hall students preparing house presentations and awards",
+    imageAlt: "Kingsbridge Academy students preparing house presentations and awards",
     content: [
       "Under clear morning skies, students across Early Years, Primary, and Secondary competed in sprints, long jump, relay races, and tug-of-war at our 14th Annual Inter-House Athletics Gala.",
       "Zuma House edged out Niger, Benue, and Ogun Houses by just twelve points after an electrifying 4x100m senior mixed relay finale.",
@@ -536,7 +536,7 @@ export const UPCOMING_EVENTS: SchoolEvent[] = [
     day: "05",
     month: "MAR",
     time: "11:00 AM – 3:00 PM",
-    location: "Iroko Hall Auditorium",
+    location: "Kingsbridge Academy Auditorium",
     category: "Community",
     description:
       "Celebrating fourteen years of scholarship, Nigerian heritage, and student leadership.",
@@ -547,7 +547,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: "t1",
     quote:
-      "Moving back to Lagos from London, we searched everywhere for a school with genuine academic rigour and warmth. Within one term at Iroko Hall, our daughter flourished in both confidence and intellectual curiosity.",
+      "Moving back to Lagos from London, we searched everywhere for a school with genuine academic rigour and warmth. Within one term at Kingsbridge Academy, our daughter flourished in both confidence and intellectual curiosity.",
     parentName: "Mrs. Oluwaseun & Engr. Bankole Martins",
     relation: "Parents of Year 4 & Year 8 Scholars",
     location: "Ikoyi, Lagos",
@@ -555,7 +555,7 @@ export const TESTIMONIALS: Testimonial[] = [
   {
     id: "t2",
     quote:
-      "What sets Iroko Hall apart is the standard of character. The teachers truly know our son, hold him to high expectations in his uniform and conduct, and celebrate his quiet strengths in science and music.",
+      "What sets Kingsbridge Academy apart is the standard of character. The teachers truly know our son, hold him to high expectations in his uniform and conduct, and celebrate his quiet strengths in science and music.",
     parentName: "Dr. Chukwuemeka Nwosu",
     relation: "Parent of SSS 2 Head Prefect Candidate",
     location: "Victoria Island, Lagos",
@@ -600,7 +600,7 @@ export const ADMISSIONS_STEPS = [
 export const ADMISSIONS_FAQS: FaqItem[] = [
   {
     id: "faq-1",
-    question: "What curriculum does Iroko Hall School follow?",
+    question: "What curriculum does Kingsbridge Academy follow?",
     answer:
       "We operate a thoughtfully integrated British-Nigerian curriculum. Nursery follows the Early Years Foundation Stage (EYFS) enriched with Montessori methods; Primary blends Cambridge Primary with Nigerian Cultural & Civic Studies; and Secondary prepares students for Checkpoint, Cambridge IGCSE, and WASSCE.",
   },
@@ -620,7 +620,7 @@ export const ADMISSIONS_FAQS: FaqItem[] = [
     id: "faq-4",
     question: "Are school uniforms and hot lunches included or arranged separately?",
     answer:
-      "Official Iroko Hall blazers, shirts, ties, skirts, trousers, and PE kits are fitted through the Campus Outfitters Store upon admission. Warm, nutritionist-planned lunches are available via our termly Refectory Meal Plan.",
+      "Official Kingsbridge Academy blazers, shirts, ties, skirts, trousers, and PE kits are fitted through the Campus Outfitters Store upon admission. Warm, nutritionist-planned lunches are available via our termly Refectory Meal Plan.",
   },
   {
     id: "faq-5",

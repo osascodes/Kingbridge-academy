@@ -10,7 +10,7 @@ import { Reveal } from "@/components/ui/MotionPrimitives";
 export const metadata: Metadata = {
   title: "Secondary College",
   description:
-    "Cambridge IGCSE, WASSCE, pure sciences, leadership, and global university counselling at Iroko Hall Secondary College.",
+    "Cambridge IGCSE, WASSCE, pure sciences, leadership, and global university counselling at Kingsbridge Academy Secondary College.",
 };
 
 const PATHWAYS = [
@@ -70,7 +70,7 @@ export default function SecondaryPage() {
                 <div className="relative aspect-[4/3] overflow-hidden rounded-tr-[5rem] rounded-bl-[5rem] rounded-tl-3xl rounded-br-3xl shadow-xl">
                   <Image
                     src="/images/secondary-science.jpg"
-                    alt="Iroko Hall Senior Secondary scholars conducting chemistry and microscopy research"
+                    alt="Kingsbridge Academy Senior Secondary scholars conducting chemistry and microscopy research"
                     fill
                     sizes="(max-width: 1024px) 100vw, 48vw"
                     className="object-cover"
@@ -106,7 +106,7 @@ export default function SecondaryPage() {
                 universities.
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#5B667E]">
-                At Iroko Hall Secondary College, students engage deeply with pure
+                At Kingsbridge Academy Secondary College, students engage deeply with pure
                 sciences, literature, mathematics, and social inquiry under subject
                 specialists. Weekly seminars, practical lab investigations, and Model UN
                 debates sharpen analytical clarity.

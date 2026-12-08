@@ -10,7 +10,7 @@ import { Reveal } from "@/components/ui/MotionPrimitives";
 export const metadata: Metadata = {
   title: "Primary School",
   description:
-    "Foundational Cambridge Primary literacy, mastery mathematics, coding, and character education for Years 1–6 at Iroko Hall School.",
+    "Foundational Cambridge Primary literacy, mastery mathematics, coding, and character education for Years 1–6 at Kingsbridge Academy.",
 };
 
 const PRIMARY_SUBJECTS = [
@@ -106,7 +106,7 @@ export default function PrimaryPage() {
                 <div className="relative aspect-[4/3] overflow-hidden rounded-t-[8rem] rounded-b-3xl shadow-xl border-4 border-[#F5F6F8]">
                   <Image
                     src="/images/primary-classroom.jpg"
-                    alt="Iroko Hall Primary pupils in navy vests and striped ties collaborating on STEM projects"
+                    alt="Kingsbridge Academy Primary pupils in navy vests and striped ties collaborating on STEM projects"
                     fill
                     sizes="(max-width: 1024px) 100vw, 48vw"
                     className="object-cover"

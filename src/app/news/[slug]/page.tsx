@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, Calendar, Clock, MapPin, User } from "lucide-react";
 import { NEWS_ARTICLES } from "@/data/schoolData";
+import { Reveal } from "@/components/ui/MotionPrimitives";
 
 export function generateStaticParams() {
   return NEWS_ARTICLES.map((article) => ({ slug: article.slug }));
@@ -51,6 +52,7 @@ export default async function NewsArticlePage({
           <span>Back to News &amp; Events</span>
         </Link>
 
+        <Reveal>
         <header className="mt-6">
           <span className="inline-block rounded-full bg-[#F5F6F8] px-4 py-1 text-xs font-semibold uppercase tracking-[0.18em] text-[#9E7D3E]">
             {article.category}
@@ -74,7 +76,9 @@ export default async function NewsArticlePage({
             </span>
           </div>
         </header>
+        </Reveal>
 
+        <Reveal delay={0.1}>
         <div className="relative mt-8 aspect-[16/10] w-full overflow-hidden rounded-[2rem] shadow-lg">
           <Image
             src={article.image}
@@ -84,6 +88,7 @@ export default async function NewsArticlePage({
             className="object-cover"
           />
         </div>
+        </Reveal>
 
         {article.eventMeta && (
           <div className="mt-8 rounded-3xl bg-[#101D3A] p-6 text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4">
@@ -108,16 +113,19 @@ export default async function NewsArticlePage({
           </div>
         )}
 
+        <Reveal delay={0.15}>
         <div className="mt-8 space-y-5 text-base sm:text-lg leading-relaxed text-[#2D3952]">
           {article.content.map((para, index) => (
             <p key={index}>{para}</p>
           ))}
         </div>
+        </Reveal>
 
         {/* Related Dispatches */}
+        <Reveal delay={0.2}>
         <section className="mt-16 pt-10 border-t border-[#ECEEF3]">
           <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#101D3A] mb-6">
-            More from the Iroko Journal
+            More from the Kingsbridge Journal
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {related.map((item) => (
@@ -136,6 +144,7 @@ export default async function NewsArticlePage({
             ))}
           </div>
         </section>
+        </Reveal>
       </article>
     </div>
   );

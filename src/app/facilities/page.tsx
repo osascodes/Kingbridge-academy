@@ -11,7 +11,7 @@ import { Reveal } from "@/components/ui/MotionPrimitives";
 export const metadata: Metadata = {
   title: "Campus & Facilities",
   description:
-    "Explore Iroko Hall School's sunlit classrooms, double-height library, specialist science laboratories, ICT robotics hub, sports grounds, and dining refectory in Lekki, Lagos.",
+    "Explore Kingsbridge Academy's sunlit classrooms, double-height library, specialist science laboratories, ICT robotics hub, sports grounds, and dining refectory in Lekki, Lagos.",
 };
 
 function getMaskClasses(aspect: string) {

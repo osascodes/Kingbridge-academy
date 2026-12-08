@@ -12,7 +12,7 @@ import { IrokoCrest } from "@/components/brand/IrokoCrest";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Discover the heritage, educational philosophy, mission, core values, and leadership team of Iroko Hall School in Lekki Phase 1, Lagos.",
+    "Discover the heritage, educational philosophy, mission, core values, and leadership team of Kingsbridge Academy in Lekki Phase 1, Lagos.",
 };
 
 const CORE_VALUES = [
@@ -51,7 +51,7 @@ export default function AboutPage() {
             </span>
           </>
         }
-        description="Founded in 2012, Iroko Hall School exists to offer Nigerian and international families an unhurried, rigorous, and deeply humane education from Early Years to University Readiness."
+        description="Founded in 2012, Kingsbridge Academy exists to offer Nigerian and international families an unhurried, rigorous, and deeply humane education from Early Years to University Readiness."
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
       />
 
@@ -67,7 +67,7 @@ export default function AboutPage() {
                 Named for endurance, built for generations.
               </h2>
               <p className="mt-5 text-base leading-relaxed text-[#2D3952]">
-                Iroko Hall School opened its doors in Lekki Phase 1 in{" "}
+                Kingsbridge Academy opened its doors in Lekki Phase 1 in{" "}
                 {SCHOOL_INFO.founded} with forty-two foundation pupils and a clear
                 conviction: Lagos families should not have to choose between strong moral
                 formation and world-class academic standards.
@@ -83,10 +83,10 @@ export default function AboutPage() {
                 <IrokoCrest className="h-16 w-16 shrink-0" showScroll />
                 <div>
                   <p className="font-display text-xl font-semibold text-[#101D3A]">
-                    The Iroko Hall Crest
+                    The Kingsbridge Academy Crest
                   </p>
                   <p className="mt-1 text-xs leading-relaxed text-[#5B667E]">
-                    Our shield unites the sheltering Iroko canopy, the open book of
+                    Our shield unites the sheltering Kingsbridge canopy, the open book of
                     scholarship, and a guiding star—symbolising moral steadiness and
                     global aspiration.
                   </p>
@@ -99,7 +99,7 @@ export default function AboutPage() {
                 <div className="relative aspect-[4/3] overflow-hidden rounded-tl-[5rem] rounded-br-[5rem] rounded-tr-3xl rounded-bl-3xl shadow-xl">
                   <Image
                     src="/images/hero-campus.jpg"
-                    alt="Iroko Hall Secondary scholars on the Lekki Phase 1 courtyard"
+                    alt="Kingsbridge Academy Secondary scholars on the Lekki Phase 1 courtyard"
                     fill
                     sizes="(max-width: 1024px) 100vw, 48vw"
                     className="object-cover"
@@ -207,7 +207,7 @@ export default function AboutPage() {
                 <div className="relative h-64 w-64 overflow-hidden rounded-full border-4 border-[#C6A15B]">
                   <Image
                     src="/images/principal-portrait.jpg"
-                    alt="Dr. Folake Adeyemi, Principal of Iroko Hall School"
+                    alt="Dr. Folake Adeyemi, Principal of Kingsbridge Academy"
                     fill
                     sizes="256px"
                     className="object-cover"
@@ -229,7 +229,7 @@ export default function AboutPage() {
                   Raising scholars who think clearly and act honourably.
                 </h2>
                 <p className="text-sm sm:text-base leading-relaxed text-white/80">
-                  Dear Parents and Prospective Families, welcome to Iroko Hall School.
+                  Dear Parents and Prospective Families, welcome to Kingsbridge Academy.
                   Choosing the right school is among the most consequential decisions a
                   family makes. You are entrusting a community with your child&apos;s
                   curiosity, friendships, habits of mind, and sense of self.

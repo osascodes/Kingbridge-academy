@@ -15,11 +15,11 @@ import { AdmissionsEnquiryForm } from "@/components/forms/AdmissionsEnquiryForm"
 export const metadata: Metadata = {
   title: "Admissions",
   description:
-    "Admissions process, entry requirements, FAQs, and online admissions enquiry for Iroko Hall School, Lekki Phase 1, Lagos.",
+    "Admissions process, entry requirements, FAQs, and online admissions enquiry for Kingsbridge Academy, Lekki Phase 1, Lagos.",
 };
 
 const REQUIREMENTS = [
-  "Completed Iroko Hall Admissions Enquiry / Application Form",
+  "Completed Kingsbridge Academy Admissions Enquiry / Application Form",
   "Two recent passport-size photographs of the prospective scholar",
   "Copy of birth certificate or international passport bio-data page",
   "Most recent academic reports (last two terms, for Year 1 – SSS 2 applicants)",

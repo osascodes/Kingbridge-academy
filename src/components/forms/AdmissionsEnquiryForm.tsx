@@ -50,7 +50,7 @@ export function AdmissionsEnquiryForm() {
     for (let i = 0; i < seed.length; i += 1) {
       hash = (hash * 31 + seed.charCodeAt(i)) % 9000;
     }
-    const refCode = `IHS-2026-${1000 + Math.abs(hash)}`;
+    const refCode = `KA-2026-${1000 + Math.abs(hash)}`;
     setSubmittedData(data);
     setSubmittedRef(refCode);
   };

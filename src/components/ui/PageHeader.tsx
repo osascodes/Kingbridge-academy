@@ -2,6 +2,7 @@ import React from "react";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
 import { CurvedDivider } from "@/components/ui/CurvedDivider";
+import { Reveal } from "@/components/ui/MotionPrimitives";
 
 interface BreadcrumbItem {
   label: string;
@@ -47,8 +48,9 @@ export function PageHeader({
         aria-hidden="true"
       />
 
-      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 pt-12 pb-20 sm:pt-16 sm:pb-24">
-        <nav aria-label="Breadcrumb" className="mb-6">
+      <Reveal>
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 pt-12 pb-20 sm:pt-16 sm:pb-24">
+          <nav aria-label="Breadcrumb" className="mb-6">
           <ol className="flex flex-wrap items-center gap-2 text-xs font-medium">
             {breadcrumbs.map((crumb, idx) => (
               <li key={crumb.label} className="inline-flex items-center gap-2">
@@ -99,7 +101,8 @@ export function PageHeader({
             {description}
           </p>
         </div>
-      </div>
+        </div>
+      </Reveal>
 
       <CurvedDivider
         variant="asymmetric-wave"

@@ -10,7 +10,7 @@ import { Reveal } from "@/components/ui/MotionPrimitives";
 export const metadata: Metadata = {
   title: "Nursery & Early Years",
   description:
-    "Early childhood development, Montessori tactile play, phonics, and warm pastoral care at Iroko Hall Nursery School in Lagos.",
+    "Early childhood development, Montessori tactile play, phonics, and warm pastoral care at Kingsbridge Academy Nursery School in Lagos.",
 };
 
 const EARLY_LEARNING_AREAS = [

@@ -6,14 +6,14 @@ import { NewsClient } from "@/components/news/NewsClient";
 export const metadata: Metadata = {
   title: "News & Events",
   description:
-    "Academic honours, campus announcements, term calendar dates, and community stories from Iroko Hall School.",
+    "Academic honours, campus announcements, term calendar dates, and community stories from Kingsbridge Academy.",
 };
 
 export default function NewsPage() {
   return (
     <div className="bg-white text-[#101D3A]">
       <PageHeader
-        eyebrow="The Iroko Journal & Calendar"
+        eyebrow="The Kingsbridge Journal & Calendar"
         title={
           <>
             News, Honours &amp;{" "}

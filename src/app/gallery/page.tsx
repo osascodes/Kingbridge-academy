@@ -6,7 +6,7 @@ import { GalleryClient } from "@/components/gallery/GalleryClient";
 export const metadata: Metadata = {
   title: "Gallery",
   description:
-    "Explore photography from Iroko Hall School across campus courtyards, laboratories, Early Years classrooms, and student life.",
+    "Explore photography from Kingsbridge Academy across campus courtyards, laboratories, Early Years classrooms, and student life.",
 };
 
 export default function GalleryPage() {

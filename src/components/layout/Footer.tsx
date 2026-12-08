@@ -67,7 +67,7 @@ export function Footer() {
               <BrandLockup variant="light" />
             </Link>
             <p className="text-sm leading-relaxed text-white/75 max-w-sm">
-              Rooted in Character, Reaching the World. Iroko Hall School is an
+              Excellence Through Knowledge. Kingsbridge Academy is an
               independent co-educational Nursery, Primary, and Secondary institution in
               Lekki Phase 1, Lagos, nurturing confident scholars of integrity.
             </p>
@@ -181,10 +181,10 @@ export function Footer() {
               <li className="flex items-center gap-3">
                 <Mail className="h-4 w-4 text-[#C6A15B] shrink-0" />
                 <a
-                  href="mailto:admissions@irokohallschool.edu.ng"
+                  href="mailto:admissions@kingsbridgeacademy.edu.ng"
                   className="hover:text-[#D8B979] break-all"
                 >
-                  admissions@irokohallschool.edu.ng
+                  admissions@kingsbridgeacademy.edu.ng
                 </a>
               </li>
             </ul>
@@ -198,7 +198,7 @@ export function Footer() {
         {/* Bottom Legal Bar */}
         <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
           <p>
-            © 2026 Iroko Hall School, Lagos. All rights reserved.
+            © 2026 Kingsbridge Academy, Lagos. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
             <Link href="/admissions" className="hover:text-white transition-colors">

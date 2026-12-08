@@ -9,7 +9,7 @@ import { ContactForm } from "@/components/forms/ContactForm";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Contact Iroko Hall School in Lekki Phase 1, Lagos by phone, email, WhatsApp, or visit our campus.",
+    "Contact Kingsbridge Academy in Lekki Phase 1, Lagos by phone, email, WhatsApp, or visit our campus.",
 };
 
 export default function ContactPage() {
@@ -40,7 +40,7 @@ export default function ContactPage() {
                     Campus Directory
                   </p>
                   <h2 className="mt-1 font-display text-3xl font-semibold text-[#101D3A]">
-                    Iroko Hall School, Lekki
+                    Kingsbridge Academy, Lekki
                   </h2>
                 </div>
 
@@ -78,7 +78,7 @@ export default function ContactPage() {
                 </ul>
 
                 <a
-                  href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}?text=Hello%20Iroko%20Hall%20School%20Admissions%2C%20I%20would%20like%20to%20enquire%20about%20a%20campus%20tour.`}
+                  href={`https://wa.me/${SCHOOL_INFO.whatsappNumber}?text=Hello%20Kingsbridge%20Hall%20School%20Admissions%2C%20I%20would%20like%20to%20enquire%20about%20a%20campus%20tour.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex w-full items-center justify-center gap-2.5 rounded-full bg-[#101D3A] px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-[#18294F]"
@@ -125,7 +125,7 @@ export default function ContactPage() {
                     fontWeight="600"
                     fontFamily="sans-serif"
                   >
-                    Iroko Hall Campus
+                    Kingsbridge Academy Campus
                   </text>
                   <text
                     x="220"

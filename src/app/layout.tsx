@@ -22,11 +22,11 @@ const jakarta = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: "Iroko Hall School | Nursery, Primary & Secondary Education in Lagos",
-    template: "%s | Iroko Hall School",
+    default: "Kingsbridge Academy | Nursery, Primary & Secondary Education in Lagos",
+    template: "%s | Kingsbridge Academy",
   },
   description:
-    "Iroko Hall School is a premier co-educational private school in Lekki Phase 1, Lagos, offering an integrated British-Nigerian curriculum across Nursery, Primary, and Secondary levels.",
+    "Kingsbridge Academy is a premier co-educational private school in Lekki Phase 1, Lagos, offering an integrated British-Nigerian curriculum across Nursery, Primary, and Secondary levels.",
 };
 
 export default function RootLayout({

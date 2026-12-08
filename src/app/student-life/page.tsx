@@ -11,7 +11,7 @@ import { ClubsShowcase } from "@/components/student-life/ClubsShowcase";
 export const metadata: Metadata = {
   title: "Student Life",
   description:
-    "Clubs, societies, sport, performing arts, the House system, and student leadership at Iroko Hall School, Lagos.",
+    "Clubs, societies, sport, performing arts, the House system, and student leadership at Kingsbridge Academy, Lagos.",
 };
 
 const HOUSES = [
@@ -74,7 +74,7 @@ export default function StudentLifePage() {
                 <div className="relative aspect-[3/4] overflow-hidden rounded-t-[6rem] rounded-b-3xl shadow-lg">
                   <Image
                     src="/images/hero-campus.jpg"
-                    alt="Iroko Hall prefects walking on campus"
+                    alt="Kingsbridge Academy prefects walking on campus"
                     fill
                     sizes="(max-width: 1024px) 50vw, 24vw"
                     className="object-cover"

@@ -23,6 +23,7 @@ import {
 } from "@/data/schoolData";
 import { CurvedDivider } from "@/components/ui/CurvedDivider";
 import { Reveal, StaggerGroup, StaggerItem } from "@/components/ui/MotionPrimitives";
+import { CountUp } from "@/components/ui/CountUp";
 import { TestimonialSlider } from "@/components/home/TestimonialSlider";
 import { IrokoCrest } from "@/components/brand/IrokoCrest";
 
@@ -36,7 +37,7 @@ export default function HomePage() {
       <section className="relative min-h-[640px] lg:min-h-[760px] flex items-center bg-[#091226] text-white overflow-hidden">
         <Image
           src="/images/hero-campus.jpg"
-          alt="Iroko Hall School students walking in tailored navy blazers on the Lekki campus courtyard"
+          alt="Kingsbridge Academy students walking in tailored navy blazers on the Lekki campus courtyard"
           fill
           priority
           sizes="100vw"
@@ -49,35 +50,42 @@ export default function HomePage() {
         />
         {/* Subtle Champagne Decorative Arc */}
         <div
-          className="pointer-events-none absolute -right-28 top-12 h-[420px] w-[420px] rounded-full border border-[#C6A15B]/25 hidden lg:block"
+          className="pointer-events-none absolute -right-28 top-12 h-[420px] w-[420px] rounded-full border border-[#C6A15B]/25 hidden lg:block animate-gentle-float"
           aria-hidden="true"
         />
 
         <div className="relative z-10 mx-auto w-full max-w-7xl px-4 sm:px-6 pt-16 pb-28 sm:pt-20 sm:pb-36">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-8">
-              <div className="inline-flex items-center gap-2.5 rounded-full border border-[#C6A15B]/45 bg-[#101D3A]/70 px-4 py-1.5 backdrop-blur-sm">
-                <span className="h-2 w-2 rounded-full bg-[#C6A15B]" />
-                <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D8B979]">
-                  Nursery · Primary · Secondary · Lekki, Lagos
-                </span>
-              </div>
+              <Reveal>
+                <div className="inline-flex items-center gap-2.5 rounded-full border border-[#C6A15B]/45 bg-[#101D3A]/70 px-4 py-1.5 backdrop-blur-sm">
+                  <span className="h-2 w-2 rounded-full bg-[#C6A15B]" />
+                  <span className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D8B979]">
+                    Nursery · Primary · Secondary · Lekki, Lagos
+                  </span>
+                </div>
+              </Reveal>
 
-              <h1 className="mt-6 font-display text-4xl sm:text-5xl lg:text-[4.25rem] font-semibold leading-[1.06] tracking-tight text-white">
-                Rooted in Character,{" "}
-                <span className="italic font-medium text-[#E2C686]">
-                  Reaching the World.
-                </span>
-              </h1>
+              <Reveal delay={0.1}>
+                <h1 className="mt-6 font-display text-4xl sm:text-5xl lg:text-[4.25rem] font-semibold leading-[1.06] tracking-tight text-white">
+                  Excellence Through Knowledge,{" "}
+                  <span className="italic font-medium text-[#E2C686]">
+                    Reaching the World.
+                  </span>
+                </h1>
+              </Reveal>
 
-              <p className="mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-white/85">
-                Iroko Hall School is an independent co-educational day school in Lekki
-                Phase 1 uniting rigorous British-Nigerian scholarship, bespoke pastoral
-                mentorship, and disciplined poise from Early Years through Sixth-Form
-                readiness.
-              </p>
+              <Reveal delay={0.2}>
+                <p className="mt-6 max-w-2xl text-base sm:text-lg leading-relaxed text-white/85">
+                  Kingsbridge Academy is an independent co-educational day school in Lekki
+                  Phase 1 uniting rigorous British-Nigerian scholarship, bespoke pastoral
+                  mentorship, and disciplined poise from Early Years through Sixth-Form
+                  readiness.
+                </p>
+              </Reveal>
 
-              <div className="mt-9 flex flex-wrap items-center gap-4">
+              <Reveal delay={0.3}>
+                <div className="mt-9 flex flex-wrap items-center gap-4">
                 <Link
                   href="/admissions"
                   className="inline-flex items-center gap-2.5 rounded-full bg-[#C6A15B] px-7 py-3.5 text-sm font-semibold text-[#091226] shadow-lg shadow-[#091226]/30 transition-all hover:bg-[#D8B979] hover:-translate-y-0.5"
@@ -91,7 +99,8 @@ export default function HomePage() {
                 >
                   <span>Explore Our School</span>
                 </Link>
-              </div>
+                </div>
+              </Reveal>
             </div>
 
             {/* Subtle Crest Floating Medallion on Desktop */}
@@ -123,7 +132,7 @@ export default function HomePage() {
               <StaggerItem key={metric.label}>
                 <div className="h-full rounded-3xl border border-[#E2E6EF] bg-white p-6 sm:p-7 shadow-lg shadow-[#101D3A]/[0.05] transition-transform duration-300 hover:-translate-y-1">
                   <p className="font-display text-4xl sm:text-5xl font-semibold text-[#101D3A]">
-                    {metric.value}
+                    <CountUp value={metric.value} />
                   </p>
                   <div className="my-3 h-0.5 w-10 bg-[#C6A15B]" />
                   <h2 className="font-sans text-sm font-semibold text-[#101D3A]">
@@ -139,7 +148,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. WELCOME TO IROKO HALL (Organic Overlapping Composition) */}
+      {/* 3. WELCOME TO KINGSBRIDGE ACADEMY (Organic Overlapping Composition) */}
       <section className="py-16 sm:py-24 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
@@ -160,7 +169,7 @@ export default function HomePage() {
                 <div className="relative aspect-[4/5] w-full overflow-hidden rounded-t-[12rem] rounded-b-[2rem] border-4 border-white shadow-xl shadow-[#101D3A]/10">
                   <Image
                     src="/images/library-study.jpg"
-                    alt="Iroko Hall students reading inside the sunlit oak library"
+                    alt="Kingsbridge Academy students reading inside the sunlit oak library"
                     fill
                     sizes="(max-width: 1024px) 100vw, 45vw"
                     className="object-cover"
@@ -183,7 +192,7 @@ export default function HomePage() {
             {/* Editorial Copy */}
             <Reveal delay={0.12} className="lg:col-span-6">
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#9E7D3E]">
-                Welcome to Iroko Hall School
+                Welcome to Kingsbridge Academy
               </p>
               <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-semibold leading-[1.12] text-[#101D3A]">
                 An Unhurried Sanctuary for{" "}
@@ -193,9 +202,9 @@ export default function HomePage() {
                 &amp; Joyful Childhood.
               </h2>
               <p className="mt-6 text-base leading-relaxed text-[#2D3952]">
-                Like the West African Iroko tree that inspires our name, a truly great
+                Like the deep roots of knowledge that inspire our motto, a truly great
                 school offers deep roots and expansive shelter. Founded in Lagos in{" "}
-                {SCHOOL_INFO.founded}, Iroko Hall School brings together seasoned
+                {SCHOOL_INFO.founded}, Kingsbridge Academy brings together seasoned
                 educators, calm sunlit architecture, and an integrated British-Nigerian
                 curriculum.
               </p>
@@ -260,13 +269,13 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <Reveal className="lg:col-span-5 lg:sticky lg:top-28">
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#9E7D3E]">
-                The Iroko Hall Distinction
+                The Kingsbridge Academy Distinction
               </p>
               <h2 className="mt-3 font-display text-3xl sm:text-4xl font-semibold leading-tight text-[#101D3A]">
                 Why discerning Lagos families entrust their children to us.
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#5B667E]">
-                Parents choose Iroko Hall not for flashy promises, but for quiet
+                Parents choose Kingsbridge Academy not for flashy promises, but for quiet
                 consistency: calm classrooms, high moral expectations, articulate
                 teachers, and measurable academic poise.
               </p>
@@ -275,7 +284,7 @@ export default function HomePage() {
               <div className="mt-8 relative aspect-[16/10] w-full overflow-hidden rounded-tr-[4rem] rounded-bl-[4rem] rounded-tl-2xl rounded-br-2xl shadow-md">
                 <Image
                   src="/images/primary-classroom.jpg"
-                  alt="Iroko Hall Primary students working attentively with their teacher"
+                  alt="Kingsbridge Academy Primary students working attentively with their teacher"
                   fill
                   sizes="(max-width: 1024px) 100vw, 38vw"
                   className="object-cover"
@@ -423,7 +432,7 @@ export default function HomePage() {
                 <div className="relative h-72 w-72 sm:h-88 sm:w-88 overflow-hidden rounded-full border-4 border-[#C6A15B]/75 shadow-2xl">
                   <Image
                     src="/images/principal-portrait.jpg"
-                    alt="Dr. Folake Adeyemi, Principal and Head of School at Iroko Hall School"
+                    alt="Dr. Folake Adeyemi, Principal and Head of School at Kingsbridge Academy"
                     fill
                     sizes="(max-width: 640px) 288px, 352px"
                     className="object-cover"
@@ -450,7 +459,7 @@ export default function HomePage() {
                 and equips them to serve with grace.&rdquo;
               </blockquote>
               <p className="mt-6 text-base leading-relaxed text-white/80">
-                When parents walk through the gates of Iroko Hall School, they immediately
+                When parents walk through the gates of Kingsbridge Academy, they immediately
                 sense the calm intentionality of our campus. Our faculty knows each child
                 deeply—celebrating every breakthrough in phonics, mathematical reasoning,
                 scientific inquiry, music, and sport.
@@ -586,7 +595,7 @@ export default function HomePage() {
                   </h3>
                   <p className="mt-3 text-base leading-relaxed text-[#5B667E]">
                     From Model UN diplomacy and Chamber Choir recitals to Robotics
-                    tournaments and varsity athletics, Iroko Hall students discover hidden
+                    tournaments and varsity athletics, Kingsbridge Academy students discover hidden
                     talents and lifelong friendships every afternoon.
                   </p>
                   <div className="mt-6 flex flex-wrap gap-3">
@@ -615,7 +624,7 @@ export default function HomePage() {
                   <div className="relative h-64 w-64 sm:h-72 sm:w-72 overflow-hidden rounded-full border-4 border-white shadow-xl">
                     <Image
                       src="/images/library-study.jpg"
-                      alt="Iroko Hall students in music, literature and creative enrichment"
+                      alt="Kingsbridge Academy students in music, literature and creative enrichment"
                       fill
                       sizes="300px"
                       className="object-cover"
@@ -637,7 +646,7 @@ export default function HomePage() {
                 Campus Life in Frames
               </p>
               <h2 className="mt-2 font-display text-3xl sm:text-4xl font-semibold text-[#101D3A]">
-                A glimpse into daily life at Iroko Hall
+                A glimpse into daily life at Kingsbridge Academy
               </h2>
             </div>
             <Link
@@ -814,7 +823,7 @@ export default function HomePage() {
             <h2 className="mt-5 font-display text-3xl sm:text-5xl font-semibold leading-tight">
               Begin your child&apos;s journey at{" "}
               <span className="italic font-normal text-[#E2C686]">
-                Iroko Hall School
+                Kingsbridge Academy
               </span>
             </h2>
             <p className="mt-4 mx-auto max-w-2xl text-base leading-relaxed text-white/80">

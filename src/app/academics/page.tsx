@@ -11,7 +11,7 @@ import { Reveal } from "@/components/ui/MotionPrimitives";
 export const metadata: Metadata = {
   title: "Academics",
   description:
-    "Explore Iroko Hall School's integrated British-Nigerian curriculum across Nursery, Primary, and Secondary divisions.",
+    "Explore Kingsbridge Academy's integrated British-Nigerian curriculum across Nursery, Primary, and Secondary divisions.",
 };
 
 const ACADEMIC_PILLARS = [
@@ -64,7 +64,7 @@ export default function AcademicsPage() {
                 Depth over haste. Understanding over cramming.
               </h2>
               <p className="mt-4 text-base leading-relaxed text-[#5B667E]">
-                Every lesson at Iroko Hall follows a clear intellectual arc: structured
+                Every lesson at Kingsbridge Academy follows a clear intellectual arc: structured
                 explanation, guided questioning, collaborative inquiry, and thoughtful
                 feedback.
               </p>
@@ -105,7 +105,7 @@ export default function AcademicsPage() {
               The Three Divisions
             </p>
             <h2 className="mt-2 font-display text-3xl sm:text-4xl font-semibold text-[#101D3A]">
-              Explore each stage of the Iroko Hall journey
+              Explore each stage of the Kingsbridge Academy journey
             </h2>
           </Reveal>
 

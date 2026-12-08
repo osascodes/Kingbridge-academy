@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Calendar, Clock, MapPin } from "lucide-react";
 import { NEWS_ARTICLES, UPCOMING_EVENTS } from "@/data/schoolData";
+import { Reveal, StaggerGroup, StaggerItem } from "@/components/ui/MotionPrimitives";
 
 const NEWS_CATEGORIES = [
   "All",
@@ -29,6 +30,7 @@ export function NewsClient() {
     <div className="space-y-16">
       {/* Featured Lead Story */}
       {category === "All" && (
+        <Reveal>
         <article className="overflow-hidden rounded-[2.5rem] border border-[#E2E6EF] bg-[#F5F6F8]/70 shadow-sm">
           <div className="grid grid-cols-1 lg:grid-cols-12 items-center">
             <div className="lg:col-span-6 relative min-h-[300px] sm:min-h-[380px] h-full">
@@ -71,6 +73,8 @@ export function NewsClient() {
             </div>
           </div>
         </article>
+              </StaggerItem>
+        </Reveal>
       )}
 
       {/* Filter Tabs + Grid + Upcoming Events */}
@@ -102,10 +106,10 @@ export function NewsClient() {
             })}
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <StaggerGroup className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {filteredArticles.map((article) => (
+              <StaggerItem key={article.slug}>
               <article
-                key={article.slug}
                 className="group flex flex-col overflow-hidden rounded-3xl border border-[#E2E6EF] bg-white shadow-sm transition-all hover:shadow-lg"
               >
                 <div className="relative aspect-[16/10] w-full overflow-hidden">
@@ -138,8 +142,9 @@ export function NewsClient() {
                   </div>
                 </div>
               </article>
+              </StaggerItem>
             ))}
-          </div>
+          </StaggerGroup>
         </div>
 
         {/* Upcoming Events Column */}

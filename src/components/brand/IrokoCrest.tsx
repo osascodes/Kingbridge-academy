@@ -7,8 +7,8 @@ interface IrokoCrestProps {
 }
 
 /**
- * Original vector heraldic crest for Iroko Hall School (IHS).
- * Combines a double-rimmed shield, guiding star, stylized Iroko canopy & trunk,
+ * Original vector heraldic crest for Kingsbridge Academy (KA).
+ * Combines a double-rimmed shield, guiding star, stylized Kingsbridge canopy & trunk,
  * and an open scholarly book resting above a heritage motto scroll.
  */
 export function IrokoCrest({
@@ -28,7 +28,7 @@ export function IrokoCrest({
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       className={className}
-      aria-label="Iroko Hall School Crest"
+      aria-label="Kingsbridge Academy Crest"
       role="img"
     >
       {/* Outer Shield Body */}
@@ -52,7 +52,7 @@ export function IrokoCrest({
         fill={goldBright}
       />
 
-      {/* Stylized Iroko Canopy Arcs */}
+      {/* Stylized Kingsbridge Canopy Arcs */}
       <path
         d="M36 53C36 42.5 46.7 36 60 36C73.3 36 84 42.5 84 53C84 59.2 78.6 63 72 63H48C41.4 63 36 59.2 36 53Z"
         fill={goldAccent}
@@ -67,7 +67,7 @@ export function IrokoCrest({
         strokeWidth="1.4"
         strokeLinecap="round"
       />
-      {/* Iroko Trunk & Roots */}
+      {/* Kingsbridge Trunk & Roots */}
       <path
         d="M60 47V73M60 55L52 49M60 55L68 49M54 73H66"
         stroke={goldBright}
@@ -139,7 +139,7 @@ export function BrandLockup({ variant = "dark", compact = false }: BrandLockupPr
         <span
           className={`font-display text-lg sm:text-xl font-semibold tracking-wide ${titleColor}`}
         >
-          Iroko Hall
+          Kingsbridge Academy
         </span>
         <span
           className={`mt-1 text-[10px] font-semibold uppercase tracking-[0.26em] ${subColor}`}
