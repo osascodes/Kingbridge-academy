@@ -73,7 +73,6 @@ export function NewsClient() {
             </div>
           </div>
         </article>
-              </StaggerItem>
         </Reveal>
       )}
 
