@@ -70,7 +70,6 @@ export function GalleryClient() {
 
   return (
     <div>
-      {/* Filter Bar */}
       <div
         className="flex flex-wrap items-center justify-center gap-2.5 mb-12"
         role="tablist"
@@ -100,7 +99,6 @@ export function GalleryClient() {
         })}
       </div>
 
-      {/* Editorial Varied Grid */}
       <motion.div
         layout={!prefersReduced}
         className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-center"
@@ -150,7 +148,6 @@ export function GalleryClient() {
         ))}
       </motion.div>
 
-      {/* Lightbox Modal */}
       <AnimatePresence>
         {activeItem && activeIndex !== null && (
           <motion.div

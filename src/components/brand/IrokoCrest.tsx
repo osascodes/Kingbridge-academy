@@ -6,11 +6,6 @@ interface IrokoCrestProps {
   tone?: "navy" | "gold" | "light";
 }
 
-/**
- * Original vector heraldic crest for Kingsbridge Academy (KA).
- * Combines a double-rimmed shield, guiding star, stylized Kingsbridge canopy & trunk,
- * and an open scholarly book resting above a heritage motto scroll.
- */
 export function IrokoCrest({
   className = "h-12 w-12",
   showScroll = false,
@@ -31,14 +26,12 @@ export function IrokoCrest({
       aria-label="Kingsbridge Academy Crest"
       role="img"
     >
-      {/* Outer Shield Body */}
       <path
         d="M16 14C16 11.7909 17.7909 10 20 10H100C102.209 10 104 11.7909 104 14V58C104 86.5 84.5 106.8 60 116C35.5 106.8 16 86.5 16 58V14Z"
         fill={shieldFill}
         stroke={outerStroke}
         strokeWidth="3.2"
       />
-      {/* Inner Hairline Shield */}
       <path
         d="M22.5 18.5C22.5 17.3954 23.3954 16.5 24.5 16.5H95.5C96.6046 16.5 97.5 17.3954 97.5 18.5V57.5C97.5 82.2 80.8 100 60 108.4C39.2 100 22.5 82.2 22.5 57.5V18.5Z"
         stroke={innerStroke}
@@ -46,13 +39,11 @@ export function IrokoCrest({
         strokeOpacity="0.65"
       />
 
-      {/* Guiding Four-Point Star at Apex */}
       <path
         d="M60 22L62.3 27.7L68 30L62.3 32.3L60 38L57.7 32.3L52 30L57.7 27.7L60 22Z"
         fill={goldBright}
       />
 
-      {/* Stylized Kingsbridge Canopy Arcs */}
       <path
         d="M36 53C36 42.5 46.7 36 60 36C73.3 36 84 42.5 84 53C84 59.2 78.6 63 72 63H48C41.4 63 36 59.2 36 53Z"
         fill={goldAccent}
@@ -60,14 +51,12 @@ export function IrokoCrest({
         stroke={goldBright}
         strokeWidth="1.8"
       />
-      {/* Inner Canopy Crown */}
       <path
         d="M44 52C44 45.8 51.2 41.5 60 41.5C68.8 41.5 76 45.8 76 52"
         stroke={goldBright}
         strokeWidth="1.4"
         strokeLinecap="round"
       />
-      {/* Kingsbridge Trunk & Roots */}
       <path
         d="M60 47V73M60 55L52 49M60 55L68 49M54 73H66"
         stroke={goldBright}
@@ -76,7 +65,6 @@ export function IrokoCrest({
         strokeLinejoin="round"
       />
 
-      {/* Open Scholarly Book at Base of Shield */}
       <path
         d="M38 78.5C45 75.8 53.5 76.2 60 80C66.5 76.2 75 75.8 82 78.5V92.5C75 90.2 66.5 90.6 60 94.2C53.5 90.6 45 90.2 38 92.5V78.5Z"
         fill="#FFFFFF"

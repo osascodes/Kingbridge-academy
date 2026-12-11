@@ -33,7 +33,6 @@ export default function HomePage() {
 
   return (
     <div className="bg-white text-[#101D3A] overflow-x-clip">
-      {/* 1. HERO SECTION */}
       <section className="relative min-h-[640px] lg:min-h-[760px] flex items-center bg-[#091226] text-white overflow-hidden">
         <Image
           src="/images/hero-campus.jpg"
@@ -43,12 +42,10 @@ export default function HomePage() {
           sizes="100vw"
           className="object-cover object-center opacity-75"
         />
-        {/* Editorial Navy Gradient Scrim */}
         <div
           className="absolute inset-0 bg-gradient-to-r from-[#091226]/92 via-[#101D3A]/65 to-[#101D3A]/20"
           aria-hidden="true"
         />
-        {/* Subtle Champagne Decorative Arc */}
         <div
           className="pointer-events-none absolute -right-28 top-12 h-[420px] w-[420px] rounded-full border border-[#C6A15B]/25 hidden lg:block animate-gentle-float"
           aria-hidden="true"
@@ -103,7 +100,6 @@ export default function HomePage() {
               </Reveal>
             </div>
 
-            {/* Subtle Crest Floating Medallion on Desktop */}
             <div className="hidden lg:flex lg:col-span-4 justify-end">
               <div className="relative rounded-[2.5rem] border border-[#C6A15B]/35 bg-[#101D3A]/75 p-8 backdrop-blur-md max-w-xs text-center shadow-2xl">
                 <IrokoCrest className="mx-auto h-24 w-24" showScroll tone="light" />
@@ -118,13 +114,11 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Curved bottom transition into white */}
         <div className="absolute bottom-0 inset-x-0 z-10">
           <CurvedDivider variant="asymmetric-wave" fillColor="#FFFFFF" />
         </div>
       </section>
 
-      {/* 2. SCHOOL ACHIEVEMENTS & HIGHLIGHTS */}
       <section className="relative z-20 -mt-10 sm:-mt-14 pb-12 sm:pb-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <StaggerGroup className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
@@ -148,19 +142,15 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3. WELCOME TO KINGSBRIDGE ACADEMY (Organic Overlapping Composition) */}
       <section className="py-16 sm:py-24 bg-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-            {/* Editorial Photo Composition with Oval + Circular Cutouts */}
             <Reveal className="lg:col-span-6 relative">
               <div className="relative mx-auto max-w-lg">
-                {/* Soft Curved Alabaster Backing Shape */}
                 <div
                   className="absolute -inset-4 sm:-inset-6 rounded-tl-[5rem] rounded-br-[5rem] rounded-tr-[2rem] rounded-bl-[2rem] bg-[#F5F6F8] -z-10"
                   aria-hidden="true"
                 />
-                {/* Champagne Gold Hairline Orbit */}
                 <div
                   className="pointer-events-none absolute -top-5 -right-5 h-36 w-36 rounded-full border border-[#C6A15B]/50 -z-10"
                   aria-hidden="true"
@@ -176,7 +166,6 @@ export default function HomePage() {
                   />
                 </div>
 
-                {/* Overlapping Circular Portrait Accent */}
                 <div className="absolute -bottom-6 -right-3 sm:-right-8 h-36 w-36 sm:h-44 sm:w-44 overflow-hidden rounded-full border-4 border-white shadow-xl bg-[#101D3A]">
                   <Image
                     src="/images/nursery-learning.jpg"
@@ -189,7 +178,6 @@ export default function HomePage() {
               </div>
             </Reveal>
 
-            {/* Editorial Copy */}
             <Reveal delay={0.12} className="lg:col-span-6">
               <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#9E7D3E]">
                 Welcome to Kingsbridge Academy
@@ -260,10 +248,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CURVED TRANSITION INTO SOFT ALABASTER */}
       <CurvedDivider variant="gentle-arc" fillColor="#F5F6F8" />
 
-      {/* 4. WHY PARENTS CHOOSE US (Editorial Staggered Split — Not 4 Identical Boxes) */}
       <section className="bg-[#F5F6F8] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
@@ -280,7 +266,6 @@ export default function HomePage() {
                 teachers, and measurable academic poise.
               </p>
 
-              {/* Softly Curved Feature Pill Image */}
               <div className="mt-8 relative aspect-[16/10] w-full overflow-hidden rounded-tr-[4rem] rounded-bl-[4rem] rounded-tl-2xl rounded-br-2xl shadow-md">
                 <Image
                   src="/images/primary-classroom.jpg"
@@ -321,7 +306,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. ACADEMIC PROGRAMMES PREVIEW (Distinct Arch Silhouettes) */}
       <section className="bg-white py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
@@ -406,10 +390,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* CURVED CHAMPAGNE CREST TRANSITION INTO DEEP NAVY */}
       <CurvedDivider variant="champagne-crest" fillColor="#101D3A" />
 
-      {/* 6. PRINCIPAL'S WELCOME MESSAGE (Deep Navy Editorial Feature) */}
       <section className="relative bg-[#101D3A] text-white py-16 sm:py-24 overflow-hidden">
         <div
           className="pointer-events-none absolute right-0 top-0 h-96 w-96 rounded-full border border-[#C6A15B]/15 translate-x-1/3 -translate-y-1/3"
@@ -418,7 +400,6 @@ export default function HomePage() {
 
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            {/* Circular / Oval Portrait Composition */}
             <Reveal className="lg:col-span-5 flex justify-center">
               <div className="relative">
                 <div
@@ -485,7 +466,6 @@ export default function HomePage() {
 
       <CurvedDivider variant="asymmetric-wave" fillColor="#FFFFFF" bgColor="#101D3A" />
 
-      {/* 7. FACILITIES & STUDENT LIFE EDITORIAL SHOWCASE */}
       <section className="bg-white py-18 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end mb-14">
@@ -508,9 +488,7 @@ export default function HomePage() {
             </Reveal>
           </div>
 
-          {/* Asymmetrical Editorial Grid */}
           <div className="grid grid-cols-1 md:grid-cols-12 gap-6 items-stretch">
-            {/* Large Left Feature: Science Labs */}
             <Reveal className="md:col-span-7">
               <div className="group relative h-full min-h-[380px] overflow-hidden rounded-[2.5rem] bg-[#101D3A]">
                 <Image
@@ -535,7 +513,6 @@ export default function HomePage() {
               </div>
             </Reveal>
 
-            {/* Right Column: Stacked Oval + Rounded Cards */}
             <div className="md:col-span-5 flex flex-col gap-6">
               <Reveal delay={0.1}>
                 <div className="group relative min-h-[220px] overflow-hidden rounded-tr-[4rem] rounded-bl-[4rem] rounded-tl-3xl rounded-br-3xl bg-[#101D3A]">
@@ -581,7 +558,6 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Student Life Highlight Banner */}
           <Reveal delay={0.15} className="mt-12">
             <div className="relative overflow-hidden rounded-[2.5rem] border border-[#E2E6EF] bg-[#F5F6F8] p-7 sm:p-11">
               <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
@@ -637,7 +613,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 8. CURATED GALLERY PREVIEW */}
       <section className="bg-[#F5F6F8] py-18 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
@@ -689,7 +664,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 9. NEWS & UPCOMING EVENTS PREVIEW */}
       <section className="bg-white py-20 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12">
@@ -711,7 +685,6 @@ export default function HomePage() {
           </Reveal>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
-            {/* Lead Story */}
             <Reveal className="lg:col-span-6">
               <Link
                 href={`/news/${leadNews.slug}`}
@@ -745,7 +718,6 @@ export default function HomePage() {
               </Link>
             </Reveal>
 
-            {/* Right Column: Recent Dispatches & Key Dates */}
             <div className="lg:col-span-6 flex flex-col justify-between gap-6">
               <div className="space-y-4">
                 {secondaryNews.map((article) => (
@@ -770,7 +742,6 @@ export default function HomePage() {
                 ))}
               </div>
 
-              {/* Next Term Event Box */}
               <Reveal delay={0.1}>
                 <div className="rounded-3xl bg-[#101D3A] p-6 text-white">
                   <div className="flex items-center justify-between">
@@ -796,7 +767,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 10. PARENT TESTIMONIALS */}
       <section className="bg-[#F5F6F8] py-18 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal className="text-center max-w-2xl mx-auto mb-12">
@@ -811,7 +781,6 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 11. ADMISSION CTA BAND */}
       <CurvedDivider variant="champagne-crest" fillColor="#101D3A" bgColor="#F5F6F8" />
       <section className="bg-[#101D3A] text-white py-16 sm:py-24">
         <div className="mx-auto max-w-5xl px-4 sm:px-6 text-center">

@@ -121,7 +121,6 @@ export default async function NewsArticlePage({
         </div>
         </Reveal>
 
-        {/* Related Dispatches */}
         <Reveal delay={0.2}>
         <section className="mt-16 pt-10 border-t border-[#ECEEF3]">
           <h2 className="font-display text-2xl sm:text-3xl font-semibold text-[#101D3A] mb-6">

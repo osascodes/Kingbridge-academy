@@ -52,7 +52,6 @@ export default function AcademicsPage() {
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Academics" }]}
       />
 
-      {/* Academic Philosophy Pillars */}
       <section className="py-16 sm:py-22">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
@@ -97,7 +96,6 @@ export default function AcademicsPage() {
 
       <CurvedDivider variant="champagne-crest" fillColor="#F5F6F8" />
 
-      {/* Three Educational Levels Showcase */}
       <section className="bg-[#F5F6F8] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 space-y-12">
           <Reveal className="max-w-2xl">

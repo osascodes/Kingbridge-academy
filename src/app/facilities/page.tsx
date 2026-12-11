@@ -44,7 +44,6 @@ export default function FacilitiesPage() {
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Facilities" }]}
       />
 
-      {/* Editorial Alternating Magazine Showcase (No Repetitive Uniform Card Grid) */}
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 space-y-20 sm:space-y-28">
           {FACILITIES.map((facility, idx) => {
@@ -116,7 +115,6 @@ export default function FacilitiesPage() {
 
       <CurvedDivider variant="champagne-crest" fillColor="#101D3A" />
 
-      {/* Campus Safeguarding & Environment Band */}
       <section className="bg-[#101D3A] text-white py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">

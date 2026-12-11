@@ -57,7 +57,6 @@ export function TestimonialSlider() {
           </AnimatePresence>
         </div>
 
-        {/* Slider Controls */}
         <div className="mt-8 flex items-center justify-between">
           <div className="flex items-center gap-2" role="tablist" aria-label="Parent testimonials">
             {TESTIMONIALS.map((item, i) => (

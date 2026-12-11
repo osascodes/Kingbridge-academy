@@ -28,7 +28,6 @@ export function NewsClient() {
 
   return (
     <div className="space-y-16">
-      {/* Featured Lead Story */}
       {category === "All" && (
         <Reveal>
         <article className="overflow-hidden rounded-[2.5rem] border border-[#E2E6EF] bg-[#F5F6F8]/70 shadow-sm">
@@ -76,7 +75,6 @@ export function NewsClient() {
         </Reveal>
       )}
 
-      {/* Filter Tabs + Grid + Upcoming Events */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
         <div className="lg:col-span-8">
           <div
@@ -146,7 +144,6 @@ export function NewsClient() {
           </StaggerGroup>
         </div>
 
-        {/* Upcoming Events Column */}
         <aside className="lg:col-span-4 rounded-[2rem] bg-[#101D3A] p-7 text-white">
           <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.22em] text-[#D8B979]">
             <Calendar className="h-4 w-4" />

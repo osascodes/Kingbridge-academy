@@ -71,7 +71,6 @@ export default function NurseryPage() {
         tone="alabaster"
       />
 
-      {/* Feature Editorial Split */}
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -140,7 +139,6 @@ export default function NurseryPage() {
 
       <CurvedDivider variant="gentle-arc" fillColor="#F5F6F8" />
 
-      {/* Early Learning Areas & Daily Rhythm */}
       <section className="bg-[#F5F6F8] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10">
@@ -175,7 +173,6 @@ export default function NurseryPage() {
               </div>
             </div>
 
-            {/* Daily Rhythm Card */}
             <Reveal delay={0.12} className="lg:col-span-5">
               <div className="rounded-[2.25rem] bg-[#101D3A] p-7 sm:p-9 text-white h-full">
                 <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[#D8B979]">

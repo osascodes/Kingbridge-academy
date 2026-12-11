@@ -8,10 +8,6 @@ interface CurvedDividerProps {
   className?: string;
 }
 
-/**
- * Architectural SVG section transition used selectively between major bands.
- * Avoids sharp horizontal cuts while maintaining restrained editorial poise.
- */
 export function CurvedDivider({
   variant = "asymmetric-wave",
   fillColor = "#F5F6F8",

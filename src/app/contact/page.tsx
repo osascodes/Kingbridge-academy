@@ -32,7 +32,6 @@ export default function ContactPage() {
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
-            {/* Left Details + Designed Architectural Map Placeholder */}
             <Reveal className="lg:col-span-5 space-y-6">
               <div className="rounded-[2rem] border border-[#E2E6EF] bg-[#F5F6F8] p-7 sm:p-8 space-y-6">
                 <div>
@@ -88,14 +87,12 @@ export default function ContactPage() {
                 </a>
               </div>
 
-              {/* Designed Location Schematic Placeholder (No broken iframe) */}
               <div className="relative overflow-hidden rounded-[2rem] bg-[#101D3A] p-7 text-white shadow-lg">
                 <svg
                   viewBox="0 0 400 180"
                   className="w-full h-36 rounded-2xl bg-[#091226]/70 border border-white/10"
                   aria-label="Campus location map illustration for Lekki Phase 1, Lagos"
                 >
-                  {/* Stylized Lekki Lagoon & Admiralty Road Grid */}
                   <path
                     d="M0 32 Q120 55 240 28 T400 38"
                     stroke="#C6A15B"
@@ -148,7 +145,6 @@ export default function ContactPage() {
               </div>
             </Reveal>
 
-            {/* Right Contact Form */}
             <Reveal delay={0.1} className="lg:col-span-7">
               <ContactForm />
             </Reveal>

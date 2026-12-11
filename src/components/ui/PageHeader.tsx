@@ -34,7 +34,6 @@ export function PageHeader({
         isNavy ? "bg-[#101D3A] text-white" : "bg-[#F5F6F8] text-[#101D3A]"
       }`}
     >
-      {/* Subtle architectural circular ring */}
       <div
         className={`pointer-events-none absolute -right-24 -top-24 h-80 w-80 rounded-full border ${
           isNavy ? "border-[#C6A15B]/20" : "border-[#C6A15B]/35"

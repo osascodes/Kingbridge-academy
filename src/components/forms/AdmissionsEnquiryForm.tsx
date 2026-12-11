@@ -43,7 +43,6 @@ export function AdmissionsEnquiryForm() {
   });
 
   const onSubmit = async (data: AdmissionsFormValues) => {
-    // Strictly frontend-only simulation: compute deterministic reference ID without server requests
     await new Promise((resolve) => setTimeout(resolve, 350));
     const seed = `${data.parentName}-${data.childName}-${data.phone}`;
     let hash = 0;

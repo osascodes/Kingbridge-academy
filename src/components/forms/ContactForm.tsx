@@ -37,7 +37,6 @@ export function ContactForm() {
   });
 
   const onSubmit = async (data: ContactFormValues) => {
-    // Strictly frontend-only form feedback
     await new Promise((resolve) => setTimeout(resolve, 300));
     setSentName(data.fullName);
   };

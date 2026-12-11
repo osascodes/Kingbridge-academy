@@ -44,7 +44,6 @@ export default function AdmissionsPage() {
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "Admissions" }]}
       />
 
-      {/* Admission Process Timeline */}
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal className="max-w-2xl mb-12">
@@ -78,7 +77,6 @@ export default function AdmissionsPage() {
 
       <CurvedDivider variant="gentle-arc" fillColor="#F5F6F8" />
 
-      {/* Requirements + Enquiry Form Split */}
       <section className="bg-[#F5F6F8] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
@@ -132,7 +130,6 @@ export default function AdmissionsPage() {
         </div>
       </section>
 
-      {/* FAQs Accordion */}
       <section className="bg-white py-18 sm:py-24">
         <div className="mx-auto max-w-4xl px-4 sm:px-6">
           <Reveal className="text-center mb-12">

@@ -55,7 +55,6 @@ export default function AboutPage() {
         breadcrumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
       />
 
-      {/* History & Background + Crest Composition */}
       <section className="py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -131,7 +130,6 @@ export default function AboutPage() {
 
       <CurvedDivider variant="gentle-arc" fillColor="#F5F6F8" />
 
-      {/* Mission, Vision & Educational Philosophy */}
       <section className="bg-[#F5F6F8] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
@@ -166,7 +164,6 @@ export default function AboutPage() {
             </Reveal>
           </div>
 
-          {/* Core Values */}
           <Reveal className="max-w-2xl mb-10">
             <p className="text-xs font-semibold uppercase tracking-[0.24em] text-[#9E7D3E]">
               Core Values &amp; Philosophy
@@ -198,7 +195,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* Principal's Full Message */}
       <section className="bg-white py-18 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <div className="rounded-[2.5rem] bg-[#101D3A] p-8 sm:p-14 text-white">
@@ -255,7 +251,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* School Leadership Team */}
       <section className="bg-[#F5F6F8] py-16 sm:py-24">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <Reveal className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">

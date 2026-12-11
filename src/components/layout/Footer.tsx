@@ -49,7 +49,6 @@ const SOCIAL_LINKS = [
 export function Footer() {
   return (
     <footer className="relative bg-[#101D3A] text-white overflow-hidden">
-      {/* Subtle decorative gold arc in top corner */}
       <div
         className="pointer-events-none absolute -top-40 -right-40 h-96 w-96 rounded-full border border-[#C6A15B]/15"
         aria-hidden="true"
@@ -61,7 +60,6 @@ export function Footer() {
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 pt-16 pb-12">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-2 lg:grid-cols-12">
-          {/* School Identity */}
           <div className="lg:col-span-4 space-y-5">
             <Link href="/" className="inline-block">
               <BrandLockup variant="light" />
@@ -89,7 +87,6 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Quick Links */}
           <div className="lg:col-span-2">
             <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.22em] text-[#D8B979] mb-4">
               Quick Links
@@ -115,7 +112,6 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Academic Programmes */}
           <div className="lg:col-span-3">
             <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.22em] text-[#D8B979] mb-4">
               Academic Pathways
@@ -158,7 +154,6 @@ export function Footer() {
             </div>
           </div>
 
-          {/* Contact Details */}
           <div className="lg:col-span-3">
             <h3 className="font-sans text-xs font-semibold uppercase tracking-[0.22em] text-[#D8B979] mb-4">
               Contact &amp; Campus
@@ -195,7 +190,6 @@ export function Footer() {
           </div>
         </div>
 
-        {/* Bottom Legal Bar */}
         <div className="mt-14 pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
           <p>
             © 2026 Kingsbridge Academy, Lagos. All rights reserved.

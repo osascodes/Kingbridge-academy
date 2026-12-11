@@ -129,7 +129,6 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full">
-      {/* Subtle Top Announcement / Contact Strip */}
       <div className="hidden lg:block bg-[#101D3A] text-white/90 border-b border-[#C6A15B]/25">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-2 text-xs tracking-wide">
           <div className="flex items-center gap-6">
@@ -157,7 +156,6 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Main Navigation Bar */}
       <nav
         aria-label="Primary navigation"
         className={`transition-all duration-300 ${
@@ -174,7 +172,6 @@ export function Navbar() {
             <BrandLockup variant="dark" />
           </Link>
 
-          {/* Desktop Navigation */}
           <div className="hidden xl:flex items-center gap-1">
             <Link
               href="/"
@@ -198,7 +195,6 @@ export function Navbar() {
               About Us
             </Link>
 
-            {/* Academics Dropdown */}
             <div
               ref={dropdownRef}
               className="relative"
@@ -305,7 +301,6 @@ export function Navbar() {
             })}
           </div>
 
-          {/* Right CTA & Mobile Trigger */}
           <div className="flex items-center gap-3">
             <Link
               href="/admissions"
@@ -331,7 +326,6 @@ export function Navbar() {
         </div>
       </nav>
 
-      {/* Mobile Navigation Drawer */}
       <AnimatePresence>
         {mobileOpen && (
           <motion.div
@@ -364,7 +358,6 @@ export function Navbar() {
                 About Us
               </Link>
 
-              {/* Expandable Academics Group */}
               <div className="rounded-xl border border-[#ECEEF3] bg-[#F5F6F8]/60 overflow-hidden">
                 <button
                   type="button"
